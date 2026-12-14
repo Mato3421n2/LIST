@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07130f">
+  <meta name="description" content="Malý vianočný list pre Ježiška.">
+  <title>Vianočný list pre Ježiška</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="snow" id="snowContainer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-star">✳</span> VIANOČNÝ LIST</div>
+    <button class="sound-toggle is-on" id="soundToggle" type="button" aria-pressed="true" title="Zapnúť alebo vypnúť Deck the Halls">
+      <span class="sound-icon" aria-hidden="true">♫</span>
+      <span id="soundLabel">Zvuk zapnutý</span>
+    </button>
+  </header>
+
+  <main class="stage">
+    <section class="intro" id="intro">
+      <div class="hero-header" id="heroHeader">
+        <p class="eyebrow"><span></span> ŠPECIÁLNA ZÁSIELKA <span></span></p>
+        <h1>JEDNO MALÉ<br><em>VIANOČNÉ ŽELANIE</em></h1>
+        <p class="intro-copy">Niektoré listy majú len jedno dôležité želanie.</p>
+        <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+          <span class="scroll-arrow">↓</span>
+          <span>Scrolluj nadol pre obálku</span>
+          <span class="scroll-arrow">↓</span>
+        </div>
+      </div>
+
+      <button class="envelope-button" id="openLetter" type="button" aria-label="Otvoriť vianočný list">
+        <span class="envelope-halo"></span>
+        <span class="envelope" id="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-preview">
+            <span class="preview-line"></span>
+            <span class="preview-line short"></span>
+            <span class="preview-line"></span>
+          </span>
+          <span class="envelope-left"></span>
+          <span class="envelope-right"></span>
+          <span class="envelope-bottom"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal"><span>✳</span></span>
+        </span>
+      </button>
+    </section>
+
+    <section class="letter-scene" id="letterScene" aria-hidden="true">
+      <article class="letter" id="letter" aria-label="List Ježiškovi">
+        <div class="letter-top">
+          <span class="letter-spark">✳</span>
+          <span>DECEMBER · 2026</span>
+          <span class="letter-spark">✳</span>
+        </div>
+        <div class="letter-rule"></div>
+        <p class="letter-greeting">Milý Ježiško,</p>
+        <div class="letter-body">
+          <p>Na Vianoce by som si veľmi prial konverzáciu s Karolínou. Nič iné nechcem, Ježiško.</p>
+          <p>Dúfam, že som bol tento rok v podstate dobrý, a ak som aj niečo vyviedol, veľmi som to oľutoval.</p>
+        </div>
+        <div class="letter-signoff">
+          <p>Ďakujem.</p>
+          <p class="signoff">S pozdravom,</p>
+          <p class="signature">Martin</p>
+        </div>
+        <div class="letter-bottom"><span>✦</span><span>VYROBENÉ S TROCHOU VIANOČNEJ MÁGIE (VIBECODE)</span><span>✦</span></div>
+      </article>
+      <button class="close-note" id="closeLetter" type="button">Zložiť list <span aria-hidden="true">↺</span></button>
+    </section>
+  </main>
+
+  <div class="bottom-reveal" id="bottomReveal">
+    <p class="open-hint" id="openHint">Klikni na obálku a otvor list</p>
+    <div class="tiny-snowflake" aria-hidden="true">❄</div>
+    <footer class="footer">
+      <span>❄</span>
+      <p>Pokojné a krásne Vianoce</p>
+      <span>❄</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script data-goatcounter="https://mato3421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
